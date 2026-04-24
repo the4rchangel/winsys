@@ -12,7 +12,7 @@ $ErrorActionPreference = 'Stop'
 $installDir = Join-Path $env:LOCALAPPDATA 'winsys'
 New-Item -ItemType Directory -Force -Path $installDir | Out-Null
 
-$base = 'https://raw.githubusercontent.com/the4rchangel/winsys/master'
+$base = 'https://raw.githubusercontent.com/the4rchangel/winsys/main'
 foreach ($file in 'winsys.ps1', 'winsys.bat') {
     Write-Host "Downloading $file..." -ForegroundColor Cyan
     Invoke-WebRequest -Uri "$base/$file" -OutFile (Join-Path $installDir $file) -UseBasicParsing

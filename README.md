@@ -56,7 +56,7 @@ This is the Windows companion to [linsys](https://github.com/the4rchangel/linsys
 Open PowerShell and run:
 
 ```powershell
-irm https://raw.githubusercontent.com/the4rchangel/winsys/master/install.ps1 | iex
+irm https://raw.githubusercontent.com/the4rchangel/winsys/main/install.ps1 | iex
 ```
 
 This downloads `winsys.ps1` + `winsys.bat` to `%LOCALAPPDATA%\winsys` and adds
